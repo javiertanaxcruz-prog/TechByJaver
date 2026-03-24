@@ -141,16 +141,8 @@ export default function Home() {
       <main>
         {/* 1. HERO SECTION */}
         <section className="relative min-h-[95vh] flex items-center justify-center pt-24 pb-12 overflow-hidden">
-          {/* Abstract subtle mesh background */}
-          <div className="absolute inset-0 z-0 opacity-40">
-            <img 
-              src={`${import.meta.env.BASE_URL}images/hero-bg.png`} 
-              alt="Background" 
-              className="w-full h-full object-cover"
-            />
-            {/* White fade at bottom to blend into next section smoothly */}
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-white"></div>
-          </div>
+          {/* Clean minimal gradient background */}
+          <div className="absolute inset-0 z-0" style={{ background: 'radial-gradient(ellipse 80% 60% at 50% 0%, hsl(214 32% 95%) 0%, hsl(0 0% 100%) 70%)' }}></div>
 
           <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <FadeIn>
