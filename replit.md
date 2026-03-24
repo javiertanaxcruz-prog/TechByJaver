@@ -21,7 +21,8 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 ```text
 artifacts-monorepo/
 ├── artifacts/              # Deployable applications
-│   └── api-server/         # Express API server
+│   ├── api-server/         # Express API server
+│   └── techbyjaver/        # TechByJaver agency website (React + Vite)
 ├── lib/                    # Shared libraries
 │   ├── api-spec/           # OpenAPI spec + Orval codegen config
 │   ├── api-client-react/   # Generated React Query hooks
@@ -34,6 +35,18 @@ artifacts-monorepo/
 ├── tsconfig.json           # Root TS project references
 └── package.json            # Root package with hoisted devDeps
 ```
+
+## Artifacts
+
+### `artifacts/techbyjaver` — TechByJaver Agency Website
+- **Kind**: React + Vite (static web)
+- **Preview Path**: `/`
+- **Description**: World-class digital agency website for TechByJaver
+- **Sections**: Navbar, Hero, Services (8), Tech Stack, Process, Portfolio (Gen-Z), Why Us, Pricing, FAQ, Gen-Z Announcement, Final CTA, Footer
+- **Key packages**: framer-motion (animations), @radix-ui/react-accordion (FAQ), lucide-react (icons), shadcn/ui components
+- **Images**: public/images/hero-bg.png, public/images/gen-z-mockup.png
+- **Contact**: javiertanaxcruz@gmail.com | 317-504-8877
+- **Portfolio link**: https://gen-z-showcase--javiertanaxcruz.replit.app/
 
 ## TypeScript & Composite Projects
 

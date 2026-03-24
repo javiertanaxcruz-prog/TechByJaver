@@ -1,0 +1,35 @@
+“Build me a world class digital agency website for TechByJaver. This needs to feel like Apple designed it — obsessive attention to detail, generous white space, clean typography, every pixel intentional. Pure white background, deep navy blue as the primary color, minimal and premium in every way.
+Here is what is true about this business — do not add anything fake:
+- We offer eight services listed below
+- Our portfolio has one real project — the Gen-Z waitlist page
+- No testimonials yet — skip this section entirely, do not add placeholder quotes
+- Websites starting at $99
+- No about section — no founder story, no personal information, this is about the business
+Include these sections in this exact order:
+- Navbar — clean, minimal, logo placeholder on the left, navigation links centered, bold navy Hire Us button on the right
+- Hero section — one powerful headline that stops people mid scroll. Bold, confident, slightly intimidating. One strong subheadline. Two buttons — Hire Us and View Our Work. Massive clean typography. Think Apple product launch energy.
+- Services section — eight service cards each with a clean icon, bold title, short punchy description, and three key benefits. Make each card feel premium. The eight services are:
+1. Custom Websites — beautiful responsive websites built for businesses that want to stand out
+2. AI Chatbots — intelligent chatbots that handle customer support bookings and lead generation 24/7
+3. Landing Pages — high converting single page websites designed to turn visitors into customers
+4. Waitlist Pages — clean professional waitlist pages for businesses and products launching soon
+5. Website Maintenance — ongoing monthly support and updates so your website never falls behind
+6. AI Automation — automate repetitive business tasks using cutting edge AI tools including email responses appointment booking and social media scheduling
+7. Social Media Setup — professional social media profile setup and branding so your business looks legitimate everywhere online
+8. SEO Optimization — get your business found on Google with search engine optimization that drives real organic traffic
+- Technology stack section — display tools as clean minimal badges. Include HTML, CSS, JavaScript, and AI tools.
+- Process section — four steps: Step 1 Discovery, Step 2 We Build, Step 3 You Review, Step 4 We Launch. Clean numbered layout.
+- Portfolio section — one featured project card only. Project name: Gen-Z. Description: An upcoming social media platform for young entrepreneurs to showcase their talents and get discovered without a degree or connections. Include a Visit Site button linking to https://gen-z-showcase–javiertanaxcruz.replit.app/ — make this single card look bold and featured, not like something is missing.
+- Why TechByJaver section — four reasons: Fast Turnaround, Direct Communication, Cutting Edge Technology, Results Focused. Clean icon grid.
+- Pricing section — Websites Starting at $99. Short sentence about custom quotes. One Get a Free Quote button in navy.
+- FAQ section — five questions:
+1. How long does a project take?
+2. Do you offer revisions?
+3. What do I need to get started?
+4. Do you offer ongoing support?
+5. What makes TechByJaver different from other agencies?
+- Gen-Z announcement section — dark navy background to contrast the white site. Announce Gen-Z as an upcoming social media platform for young entrepreneurs. One compelling headline, one punchy description, Join the Waitlist button linking to https://gen-z-showcase–javiertanaxcruz.replit.app/
+- Final call to action section — bold push before the footer. Two options: Hire Us or Join the Gen-Z Waitlist.
+- Footer — javiertanaxcruz@gmail.com, 317-504-8877, social media links for Instagram TikTok and LinkedIn, Copyright 2026 TechByJaver All Rights Reserved.
+No about section. No fake testimonials. No made up numbers. No founder story. Let the work speak.
+Overall feeling: world class agency that belongs at the top. Apple meets IBM. Clean, minimal, confident, and built to dominate. Every section intentional. Every word earned.”
