@@ -367,20 +367,28 @@ export default function Home() {
         </section>
 
         {/* 9. GEN-Z ANNOUNCEMENT SECTION */}
-        <section className="py-24 md:py-32 bg-primary text-white text-center relative overflow-hidden">
-          {/* Subtle light leak effects */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-accent/20 rounded-full blur-[120px] pointer-events-none"></div>
-          
+        <section className="py-24 md:py-32 text-white text-center relative overflow-hidden" style={{ backgroundColor: '#0a0a0a' }}>
+          {/* Subtle grey radial glow */}
+          <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(80,80,80,0.18) 0%, transparent 70%)' }}></div>
+          {/* Thin top border line in grey */}
+          <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(160,160,160,0.3), transparent)' }}></div>
+          {/* Thin bottom border line in grey */}
+          <div className="absolute bottom-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(160,160,160,0.3), transparent)' }}></div>
+
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <FadeIn>
-              <h2 className="text-5xl md:text-7xl font-display font-bold mb-8 tracking-tighter">
+              <p className="text-xs font-bold uppercase tracking-[0.3em] mb-6" style={{ color: '#6b6b6b' }}>Coming Soon</p>
+              <h2 className="text-5xl md:text-7xl font-display font-bold mb-8 tracking-tighter" style={{ color: '#f0f0f0' }}>
                 Something Big Is Coming.
               </h2>
-              <p className="text-xl md:text-2xl text-white/80 leading-relaxed mb-12 max-w-3xl mx-auto">
+              <p className="text-xl md:text-2xl leading-relaxed mb-12 max-w-3xl mx-auto" style={{ color: '#888888' }}>
                 Gen-Z is a social media platform built for young entrepreneurs. No degree required. No connections needed. Just talent.
               </p>
               
-              <Button size="lg" className="bg-white text-primary hover:bg-white/90 h-14 px-10 text-lg shadow-xl shadow-black/20" asChild>
+              <Button size="lg" asChild className="h-14 px-10 text-lg font-semibold border" style={{ backgroundColor: 'transparent', color: '#f0f0f0', borderColor: 'rgba(160,160,160,0.35)' }}
+                onMouseEnter={e => { (e.currentTarget as HTMLElement).style.backgroundColor = 'rgba(255,255,255,0.07)'; }}
+                onMouseLeave={e => { (e.currentTarget as HTMLElement).style.backgroundColor = 'transparent'; }}
+              >
                 <a href="https://gen-z-showcase--javiertanaxcruz.replit.app/" target="_blank" rel="noopener noreferrer">
                   Join the Waitlist
                 </a>
