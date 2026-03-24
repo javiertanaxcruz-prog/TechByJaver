@@ -1,4 +1,4 @@
-import { Instagram, Linkedin, Phone, Mail } from "lucide-react";
+import { Phone, Mail } from "lucide-react";
 
 export function Footer() {
   return (
@@ -26,16 +26,14 @@ export function Footer() {
             </a>
           </div>
 
-          <div className="flex items-center space-x-5">
-            <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-all">
-              <Instagram className="w-4 h-4" />
-            </a>
-            {/* TikTok Icon placeholder using a generic icon since it might not be in basic lucide set natively for older versions */}
-            <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-all font-bold font-sans text-sm">
-              <span className="leading-none">TT</span>
-            </a>
-            <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-foreground hover:bg-primary hover:text-white transition-all">
-              <Linkedin className="w-4 h-4" />
+          <div className="flex items-center">
+            <a
+              href="https://linktr.ee/Javer.texh"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-5 py-2.5 rounded-full bg-secondary text-foreground text-sm font-semibold hover:bg-primary hover:text-white transition-all"
+            >
+              Linktree
             </a>
           </div>
         </div>
