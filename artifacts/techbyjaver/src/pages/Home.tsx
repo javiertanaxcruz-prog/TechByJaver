@@ -269,31 +269,53 @@ export default function Home() {
             </FadeIn>
 
             <FadeIn>
-              <div className="bg-primary rounded-[2rem] md:rounded-[3rem] overflow-hidden text-white flex flex-col lg:flex-row shadow-2xl shadow-primary/20">
-                <div className="p-10 md:p-16 lg:p-24 flex flex-col justify-center lg:w-1/2">
-                  <div className="flex gap-2 mb-6">
-                    <span className="px-3 py-1 rounded-full border border-white/20 text-xs font-medium uppercase tracking-wider text-white/80">Social Media</span>
-                    <span className="px-3 py-1 rounded-full border border-white/20 text-xs font-medium uppercase tracking-wider text-white/80">Platform</span>
-                  </div>
-                  <h3 className="text-5xl md:text-6xl font-display font-bold mb-6">Gen-Z</h3>
-                  <p className="text-lg md:text-xl text-white/70 leading-relaxed mb-10">
-                    An upcoming social media platform for young entrepreneurs to showcase their talents and get discovered — without a degree or connections.
+              <div
+                className="rounded-[2rem] md:rounded-[3rem] overflow-hidden flex flex-col lg:flex-row shadow-2xl shadow-black/40 relative"
+                style={{ backgroundColor: '#0a0a0a', border: '1px solid rgba(160,160,160,0.12)' }}
+              >
+                {/* Top grey divider line */}
+                <div className="absolute top-0 left-0 right-0 h-px" style={{ background: 'linear-gradient(90deg, transparent, rgba(160,160,160,0.25), transparent)' }}></div>
+
+                {/* Left: content */}
+                <div className="p-10 md:p-16 lg:p-24 flex flex-col justify-center lg:w-1/2 relative z-10">
+                  <span className="text-xs font-bold uppercase tracking-[0.3em] mb-8 block" style={{ color: '#6b6b6b' }}>
+                    Current Project — TechByJaver
+                  </span>
+                  <h3 className="text-6xl md:text-7xl font-display font-bold mb-6 tracking-tighter" style={{ color: '#f0f0f0' }}>
+                    Gen-Z
+                  </h3>
+                  <p className="text-lg md:text-xl leading-relaxed mb-10" style={{ color: '#888888' }}>
+                    The next social platform for young entrepreneurs. Showcase your skills, build your portfolio, and get discovered by the people who matter.
                   </p>
-                  <Button variant="outline" size="lg" asChild className="self-start border-white/30 text-white hover:bg-white hover:text-primary">
+                  <Button size="lg" asChild className="self-start h-12 px-8 font-semibold border"
+                    style={{ backgroundColor: 'transparent', color: '#f0f0f0', borderColor: 'rgba(160,160,160,0.35)' }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.backgroundColor = 'rgba(255,255,255,0.07)'; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.backgroundColor = 'transparent'; }}
+                  >
                     <a href="https://gen-z-showcase--javiertanaxcruz.replit.app/" target="_blank" rel="noopener noreferrer">
-                      Visit Site <ArrowRight className="ml-2 w-5 h-5" />
+                      Visit Site <ArrowRight className="ml-2 w-4 h-4" />
                     </a>
                   </Button>
                 </div>
-                
-                <div className="lg:w-1/2 relative bg-primary-foreground/5 min-h-[400px] lg:min-h-auto">
-                  {/* Subtle radial gradient overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-primary via-transparent to-transparent z-10"></div>
-                  <img 
-                    src={`${import.meta.env.BASE_URL}images/gen-z-mockup.png`} 
-                    alt="Gen-Z Platform Mockup" 
-                    className="absolute inset-0 w-full h-full object-cover object-left-top"
-                  />
+
+                {/* Right: big Z logo */}
+                <div className="lg:w-1/2 relative min-h-[340px] lg:min-h-auto flex items-center justify-center overflow-hidden">
+                  {/* Subtle radial glow behind the Z */}
+                  <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse 70% 70% at 50% 50%, rgba(255,255,255,0.04) 0%, transparent 70%)' }}></div>
+                  {/* Vertical left separator */}
+                  <div className="hidden lg:block absolute left-0 top-8 bottom-8 w-px" style={{ background: 'linear-gradient(180deg, transparent, rgba(160,160,160,0.2), transparent)' }}></div>
+                  <span
+                    className="font-display font-bold select-none"
+                    style={{
+                      fontSize: 'clamp(180px, 22vw, 320px)',
+                      color: 'rgba(255,255,255,0.92)',
+                      lineHeight: 1,
+                      letterSpacing: '-0.05em',
+                      textShadow: '0 0 80px rgba(255,255,255,0.08)',
+                    }}
+                  >
+                    Z
+                  </span>
                 </div>
               </div>
             </FadeIn>
